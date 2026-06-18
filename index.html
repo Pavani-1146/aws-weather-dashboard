@@ -1,20 +1,25 @@
 <!DOCTYPE html>
 <html>
 <head>
-  <title>Weather Dashboard</title>
-  <link rel="stylesheet" href="style.css">
+    <title>AWS Weather Dashboard</title>
+    <link rel="stylesheet" href="style.css">
 </head>
 <body>
 
-<h1>Weather Dashboard</h1>
+    <div class="container">
+        <h1>🌤 AWS Weather Dashboard</h1>
 
-<input id="city" placeholder="Enter city">
+        <input
+            type="text"
+            id="city"
+            placeholder="Enter city name">
 
-<button onclick="getWeather()">
-Search
-</button>
+        <button onclick="getWeather()">
+            Search
+        </button>
 
-<div id="result"></div>
+        <div id="result"></div>
+    </div>
 
 <script src="script.js"></script>
 
